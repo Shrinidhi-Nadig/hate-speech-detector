@@ -126,3 +126,4 @@ Python, scikit-learn, NLTK / spaCy, Hugging Face Transformers, Pandas, Matplotli
 ## License
 
 [MIT / Apache 2.0], dataset used under its original license.
+# hate-speech-detector
